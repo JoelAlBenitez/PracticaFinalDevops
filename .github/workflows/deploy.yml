@@ -46,8 +46,8 @@ jobs:
           push: true
           platforms: linux/amd64
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/hello-world-devops:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/hello-world-devops:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/proyectofinaldevops:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/proyectofinaldevops:${{ github.sha }}
 
       # 8. Desplegar en Render
       - name: Deploy to Render
