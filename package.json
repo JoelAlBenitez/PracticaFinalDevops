@@ -1,0 +1,25 @@
+{
+  "name": "practicafinaldevops",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoelAlBenitez/PracticaFinalDevops.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JoelAlBenitez/PracticaFinalDevops/issues"
+  },
+  "homepage": "https://github.com/JoelAlBenitez/PracticaFinalDevops#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
